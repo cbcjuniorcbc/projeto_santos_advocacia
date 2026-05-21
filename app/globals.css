@@ -25,10 +25,10 @@ body {
   color: #FAFAFA;
 }
 
-/* Light mode overrides */
+/* Light mode overrides — graphite gray */
 html:not(.dark) body {
-  background-color: #FAFAFA;
-  color: #09090B;
+  background-color: #F0F0F0;
+  color: #18181B;
 }
 
 /* Grain texture overlay via pseudo-element */

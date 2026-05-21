@@ -9,7 +9,7 @@ const NAV_LINKS = [
 
 export function Footer() {
   return (
-    <footer className="bg-zinc-950 border-t border-zinc-800 pt-16 pb-8">
+    <footer className="bg-zinc-100 dark:bg-zinc-950 border-t border-zinc-200 dark:border-zinc-800 pt-16 pb-8">
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
           {/* Brand */}
@@ -19,9 +19,9 @@ export function Footer() {
               alt="Santos Advocacia Especializada"
               width={200}
               height={50}
-              className="h-12 w-auto mb-4"
+              className="h-12 w-auto mb-4 dark:brightness-100 brightness-0"
             />
-            <p className="text-zinc-500 text-sm italic mb-4">
+            <p className="text-zinc-600 dark:text-zinc-500 text-sm italic mb-4">
               &ldquo;{OFFICE.slogan}&rdquo;
             </p>
             <div className="flex items-center gap-3">
@@ -30,7 +30,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
-                className="text-zinc-600 hover:text-gold transition-colors"
+                className="text-zinc-500 dark:text-zinc-600 hover:text-gold transition-colors"
               >
                 <InstagramIcon className="w-5 h-5" />
               </a>
@@ -39,7 +39,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook"
-                className="text-zinc-600 hover:text-gold transition-colors"
+                className="text-zinc-500 dark:text-zinc-600 hover:text-gold transition-colors"
               >
                 <FacebookIcon className="w-5 h-5" />
               </a>
@@ -48,7 +48,7 @@ export function Footer() {
 
           {/* Navigation */}
           <div>
-            <p className="text-xs text-zinc-500 uppercase tracking-wider mb-4">Navegação</p>
+            <p className="text-xs text-zinc-600 dark:text-zinc-500 uppercase tracking-wider mb-4">Navegação</p>
             <ul className="space-y-2">
               {NAV_LINKS.map((link) => (
                 <li key={link.href}>
@@ -65,8 +65,8 @@ export function Footer() {
 
           {/* Contact */}
           <div>
-            <p className="text-xs text-zinc-500 uppercase tracking-wider mb-4">Contato</p>
-            <ul className="space-y-2 text-sm text-zinc-400">
+            <p className="text-xs text-zinc-600 dark:text-zinc-500 uppercase tracking-wider mb-4">Contato</p>
+            <ul className="space-y-2 text-sm text-zinc-600 dark:text-zinc-400">
               <li>
                 <a href={`tel:${OFFICE.phoneTel}`} className="hover:text-gold transition-colors">
                   {OFFICE.phone}
@@ -90,14 +90,14 @@ export function Footer() {
                   {OFFICE.email}
                 </a>
               </li>
-              <li className="text-zinc-600 mt-2">
+              <li className="text-zinc-500 dark:text-zinc-600 mt-2">
                 {OFFICE.address.city} – {OFFICE.address.state}
               </li>
             </ul>
           </div>
         </div>
 
-        <div className="border-t border-zinc-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-zinc-600">
+        <div className="border-t border-zinc-200 dark:border-zinc-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-zinc-500 dark:text-zinc-600">
           <p>© 2026 Santos Advocacia Especializada. Todos os direitos reservados.</p>
           <p>Este site tem caráter exclusivamente informativo e não configura consulta jurídica.</p>
         </div>

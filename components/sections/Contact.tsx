@@ -4,7 +4,7 @@ import { OFFICE } from "@/lib/constants";
 
 export function Contact() {
   return (
-    <section id="contato" className="py-24 bg-zinc-900 dark:bg-zinc-900">
+    <section id="contato" className="py-24 bg-zinc-200 dark:bg-zinc-900">
       <div className="max-w-7xl mx-auto px-6">
         <SectionTitle
           tag="Contato"
@@ -15,24 +15,24 @@ export function Contact() {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-4">
           {/* Form */}
-          <div className="bg-zinc-950 border border-zinc-800 rounded p-8">
-            <h3 className="font-serif text-xl text-zinc-50 mb-6">Envie uma mensagem</h3>
+          <div className="bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded p-8">
+            <h3 className="font-serif text-xl text-zinc-900 dark:text-zinc-50 mb-6">Envie uma mensagem</h3>
             <ContactForm />
           </div>
 
           {/* Contact data */}
-          <div className="bg-zinc-950 border border-zinc-800 rounded p-8">
-            <h3 className="font-serif text-xl text-zinc-50 mb-6">Informações de contato</h3>
+          <div className="bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded p-8">
+            <h3 className="font-serif text-xl text-zinc-900 dark:text-zinc-50 mb-6">Informações de contato</h3>
             <ul className="space-y-5">
               <li className="flex items-start gap-4">
                 <PhoneIcon className="w-5 h-5 text-gold mt-0.5 flex-shrink-0" />
                 <div>
-                  <p className="text-xs text-zinc-500 uppercase tracking-wider mb-0.5">WhatsApp</p>
+                  <p className="text-xs text-zinc-600 dark:text-zinc-500 uppercase tracking-wider mb-0.5">WhatsApp</p>
                   <a
                     href={OFFICE.whatsappLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-zinc-300 hover:text-gold transition-colors"
+                    className="text-zinc-700 dark:text-zinc-300 hover:text-gold transition-colors"
                   >
                     {OFFICE.whatsapp}
                   </a>
@@ -41,10 +41,10 @@ export function Contact() {
               <li className="flex items-start gap-4">
                 <PhoneIcon className="w-5 h-5 text-gold mt-0.5 flex-shrink-0" />
                 <div>
-                  <p className="text-xs text-zinc-500 uppercase tracking-wider mb-0.5">Telefone</p>
+                  <p className="text-xs text-zinc-600 dark:text-zinc-500 uppercase tracking-wider mb-0.5">Telefone</p>
                   <a
                     href={`tel:${OFFICE.phoneTel}`}
-                    className="text-zinc-300 hover:text-gold transition-colors"
+                    className="text-zinc-700 dark:text-zinc-300 hover:text-gold transition-colors"
                   >
                     {OFFICE.phone}
                   </a>
@@ -53,10 +53,10 @@ export function Contact() {
               <li className="flex items-start gap-4">
                 <MailIcon className="w-5 h-5 text-gold mt-0.5 flex-shrink-0" />
                 <div>
-                  <p className="text-xs text-zinc-500 uppercase tracking-wider mb-0.5">E-mail</p>
+                  <p className="text-xs text-zinc-600 dark:text-zinc-500 uppercase tracking-wider mb-0.5">E-mail</p>
                   <a
                     href={`mailto:${OFFICE.email}`}
-                    className="text-zinc-300 hover:text-gold transition-colors break-all"
+                    className="text-zinc-700 dark:text-zinc-300 hover:text-gold transition-colors break-all"
                   >
                     {OFFICE.email}
                   </a>
@@ -65,12 +65,12 @@ export function Contact() {
               <li className="flex items-start gap-4">
                 <MapPinIcon className="w-5 h-5 text-gold mt-0.5 flex-shrink-0" />
                 <div>
-                  <p className="text-xs text-zinc-500 uppercase tracking-wider mb-0.5">Endereço</p>
+                  <p className="text-xs text-zinc-600 dark:text-zinc-500 uppercase tracking-wider mb-0.5">Endereço</p>
                   <a
                     href={`https://maps.google.com/?q=${encodeURIComponent(OFFICE.address.full)}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-zinc-300 hover:text-gold transition-colors"
+                    className="text-zinc-700 dark:text-zinc-300 hover:text-gold transition-colors"
                   >
                     {OFFICE.address.street}
                     <br />
@@ -83,13 +83,13 @@ export function Contact() {
               <li className="flex items-start gap-4">
                 <ClockIcon className="w-5 h-5 text-gold mt-0.5 flex-shrink-0" />
                 <div>
-                  <p className="text-xs text-zinc-500 uppercase tracking-wider mb-0.5">Horário</p>
-                  <p className="text-zinc-300">{OFFICE.hours}</p>
+                  <p className="text-xs text-zinc-600 dark:text-zinc-500 uppercase tracking-wider mb-0.5">Horário</p>
+                  <p className="text-zinc-700 dark:text-zinc-300">{OFFICE.hours}</p>
                 </div>
               </li>
             </ul>
 
-            <div className="mt-6 pt-6 border-t border-zinc-800 flex items-center gap-4">
+            <div className="mt-6 pt-6 border-t border-zinc-200 dark:border-zinc-800 flex items-center gap-4">
               <a
                 href={OFFICE.instagram}
                 target="_blank"
@@ -113,7 +113,7 @@ export function Contact() {
         </div>
 
         {/* Google Maps */}
-        <div className="mt-8 rounded overflow-hidden border border-zinc-800">
+        <div className="mt-8 rounded overflow-hidden border border-zinc-200 dark:border-zinc-800">
           <iframe
             src={OFFICE.mapsEmbed}
             width="100%"

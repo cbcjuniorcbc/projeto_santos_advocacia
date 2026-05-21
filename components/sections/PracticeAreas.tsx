@@ -3,7 +3,7 @@ import { PRACTICE_AREAS } from "@/lib/constants";
 
 export function PracticeAreas() {
   return (
-    <section id="areas" className="py-24 bg-zinc-900 dark:bg-zinc-900">
+    <section id="areas" className="py-24 bg-zinc-200 dark:bg-zinc-900">
       <div className="max-w-7xl mx-auto px-6">
         <SectionTitle
           tag="Áreas de Atuação"
@@ -16,18 +16,18 @@ export function PracticeAreas() {
           {PRACTICE_AREAS.map((area) => (
             <article
               key={area.id}
-              className="group bg-zinc-950 border border-zinc-800 rounded p-8 hover:border-gold/60 transition-all duration-200 hover:shadow-[0_0_30px_rgba(201,168,76,0.08)]"
+              className="group bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded p-8 hover:border-gold/60 transition-all duration-200 hover:shadow-[0_0_30px_rgba(201,168,76,0.08)]"
             >
               <div className="w-10 h-10 rounded bg-gold/10 flex items-center justify-center mb-6 group-hover:bg-gold/20 transition-colors">
                 <ScaleIcon className="w-5 h-5 text-gold" />
               </div>
 
-              <h3 className="font-serif text-xl text-zinc-50 mb-3">{area.title}</h3>
-              <p className="text-zinc-500 text-sm leading-relaxed mb-6">{area.description}</p>
+              <h3 className="font-serif text-xl text-zinc-900 dark:text-zinc-50 mb-3">{area.title}</h3>
+              <p className="text-zinc-600 dark:text-zinc-500 text-sm leading-relaxed mb-6">{area.description}</p>
 
               <ul className="space-y-2">
                 {area.details.map((detail) => (
-                  <li key={detail} className="flex items-start gap-2 text-sm text-zinc-400">
+                  <li key={detail} className="flex items-start gap-2 text-sm text-zinc-500 dark:text-zinc-400">
                     <span
                       className="mt-1.5 w-1 h-1 rounded-full bg-gold flex-shrink-0"
                       aria-hidden="true"

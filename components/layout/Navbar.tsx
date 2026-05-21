@@ -29,7 +29,7 @@ export function Navbar() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
         scrolled
-          ? "bg-zinc-950/90 backdrop-blur-md border-b border-zinc-800"
+          ? "bg-zinc-100/90 dark:bg-zinc-950/90 backdrop-blur-md border-b border-zinc-200 dark:border-zinc-800"
           : "bg-transparent"
       )}
     >
@@ -41,19 +41,11 @@ export function Navbar() {
         {/* Logo */}
         <Link href="/" aria-label="Santos Advocacia Especializada — página inicial">
           <Image
-            src="/images/logo-fundo-preto.png"
-            alt="Santos Advocacia Especializada"
-            width={160}
-            height={40}
-            className="h-10 w-auto dark:block hidden"
-            priority
-          />
-          <Image
             src="/images/logo-dourado.png"
             alt="Santos Advocacia Especializada"
-            width={160}
-            height={40}
-            className="h-10 w-auto dark:hidden block"
+            width={200}
+            height={52}
+            className="h-12 w-auto dark:brightness-100 brightness-0"
             priority
           />
         </Link>
@@ -64,7 +56,7 @@ export function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-zinc-300 hover:text-gold transition-colors duration-150"
+              className="text-sm text-zinc-700 dark:text-zinc-300 hover:text-gold transition-colors duration-150"
             >
               {link.label}
             </a>
@@ -76,7 +68,7 @@ export function Navbar() {
           <button
             onClick={toggle}
             aria-label={isDark ? "Ativar modo claro" : "Ativar modo escuro"}
-            className="p-2 rounded-full text-zinc-400 hover:text-gold transition-colors"
+            className="p-2 rounded-full text-zinc-600 dark:text-zinc-400 hover:text-gold transition-colors"
           >
             {isDark ? <SunIcon /> : <MoonIcon />}
           </button>
@@ -92,7 +84,7 @@ export function Navbar() {
 
         {/* Mobile hamburger */}
         <button
-          className="md:hidden p-2 text-zinc-400 hover:text-gold"
+          className="md:hidden p-2 text-zinc-600 dark:text-zinc-400 hover:text-gold"
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
           aria-expanded={menuOpen}
@@ -103,13 +95,13 @@ export function Navbar() {
 
       {/* Mobile drawer */}
       {menuOpen && (
-        <div className="md:hidden bg-zinc-950 border-t border-zinc-800 px-6 py-4 flex flex-col gap-1">
+        <div className="md:hidden bg-white dark:bg-zinc-950 border-t border-zinc-200 dark:border-zinc-800 px-6 py-4 flex flex-col gap-1">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
               onClick={() => setMenuOpen(false)}
-              className="text-zinc-300 hover:text-gold transition-colors py-3 border-b border-zinc-800 last:border-0"
+              className="text-zinc-700 dark:text-zinc-300 hover:text-gold transition-colors py-3 border-b border-zinc-200 dark:border-zinc-800 last:border-0"
             >
               {link.label}
             </a>
@@ -124,7 +116,7 @@ export function Navbar() {
           </a>
           <button
             onClick={toggle}
-            className="mt-2 text-sm text-zinc-500 hover:text-gold transition-colors py-2"
+            className="mt-2 text-sm text-zinc-500 dark:text-zinc-500 hover:text-gold transition-colors py-2"
           >
             {isDark ? "Modo Claro" : "Modo Escuro"}
           </button>

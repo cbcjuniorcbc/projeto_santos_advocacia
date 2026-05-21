@@ -4,7 +4,7 @@ import { OFFICE, LAWYER } from "@/lib/constants";
 
 export function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center grain overflow-hidden bg-zinc-950 dark:bg-zinc-950">
+    <section className="relative min-h-screen flex items-center grain overflow-hidden bg-zinc-100 dark:bg-zinc-950">
       {/* Balança silhouette background */}
       <div
         className="absolute inset-0 flex items-center justify-end pr-8 opacity-[0.04] pointer-events-none select-none"
@@ -15,7 +15,7 @@ export function Hero() {
 
       {/* Gradient overlay */}
       <div
-        className="absolute inset-0 bg-linear-to-br from-zinc-950 via-zinc-950/95 to-zinc-900 pointer-events-none"
+        className="absolute inset-0 bg-linear-to-br from-zinc-100 via-zinc-100/95 to-zinc-200 dark:from-zinc-950 dark:via-zinc-950/95 dark:to-zinc-900 pointer-events-none"
         aria-hidden="true"
       />
 
@@ -26,11 +26,11 @@ export function Hero() {
             Advocacia em Embu das Artes e Grande São Paulo
           </p>
 
-          <h1 className="font-serif text-5xl md:text-6xl lg:text-7xl text-zinc-50 leading-tight mb-6">
+          <h1 className="font-serif text-4xl md:text-5xl xl:text-6xl text-zinc-900 dark:text-zinc-50 leading-tight mb-6 whitespace-nowrap">
             {OFFICE.slogan}
           </h1>
 
-          <p className="text-zinc-400 text-lg leading-relaxed mb-10 max-w-lg">
+          <p className="text-zinc-600 dark:text-zinc-400 text-lg leading-relaxed mb-10 max-w-lg">
             Escritório especializado em Direito Trabalhista, Cível e Previdenciário.
             Mais de 20 anos de atuação com comprometimento, ética e resultados.
           </p>
@@ -44,19 +44,19 @@ export function Hero() {
             </Button>
           </div>
 
-          <div className="mt-12 pt-8 border-t border-zinc-800 flex items-center gap-6">
+          <div className="mt-12 pt-8 border-t border-zinc-200 dark:border-zinc-800 flex items-center gap-6">
             <div>
-              <p className="text-zinc-50 font-semibold text-2xl font-serif">20+</p>
+              <p className="text-zinc-900 dark:text-zinc-50 font-semibold text-2xl font-serif">20+</p>
               <p className="text-zinc-500 text-sm">anos de atuação</p>
             </div>
-            <div className="w-px h-10 bg-zinc-800" aria-hidden="true" />
+            <div className="w-px h-10 bg-zinc-300 dark:bg-zinc-800" aria-hidden="true" />
             <div>
-              <p className="text-zinc-50 font-semibold text-2xl font-serif">3</p>
+              <p className="text-zinc-900 dark:text-zinc-50 font-semibold text-2xl font-serif">3</p>
               <p className="text-zinc-500 text-sm">áreas de especialização</p>
             </div>
-            <div className="w-px h-10 bg-zinc-800" aria-hidden="true" />
+            <div className="w-px h-10 bg-zinc-300 dark:bg-zinc-800" aria-hidden="true" />
             <div>
-              <p className="text-zinc-50 font-semibold text-2xl font-serif">SP</p>
+              <p className="text-zinc-900 dark:text-zinc-50 font-semibold text-2xl font-serif">SP</p>
               <p className="text-zinc-500 text-sm">Grande São Paulo</p>
             </div>
           </div>
@@ -69,7 +69,7 @@ export function Hero() {
               className="absolute inset-0 border border-gold/30 rounded translate-x-4 translate-y-4"
               aria-hidden="true"
             />
-            <div className="relative w-full h-full rounded overflow-hidden border border-zinc-700">
+            <div className="relative w-full h-full rounded overflow-hidden border border-zinc-300 dark:border-zinc-700">
               <Image
                 src="/images/foto-dra.jpeg"
                 alt={`${LAWYER.name} — ${LAWYER.title}`}

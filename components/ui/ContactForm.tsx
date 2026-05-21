@@ -57,7 +57,7 @@ export function ContactForm() {
   };
 
   const inputClass =
-    "w-full bg-zinc-900 border border-zinc-700 rounded px-4 py-3 text-zinc-50 placeholder-zinc-600 text-sm focus:outline-none focus:border-gold transition-colors";
+    "w-full bg-zinc-100 dark:bg-zinc-900 border border-zinc-300 dark:border-zinc-700 rounded px-4 py-3 text-zinc-900 dark:text-zinc-50 placeholder-zinc-400 text-sm focus:outline-none focus:border-gold transition-colors";
 
   return (
     <form onSubmit={handleSubmit} noValidate className="space-y-4">
@@ -65,7 +65,7 @@ export function ContactForm() {
       <input type="checkbox" name="botcheck" className="hidden" aria-hidden="true" />
 
       <div>
-        <label htmlFor="name" className="block text-xs text-zinc-500 mb-1 uppercase tracking-wider">
+        <label htmlFor="name" className="block text-xs text-zinc-600 dark:text-zinc-500 mb-1 uppercase tracking-wider">
           Nome completo *
         </label>
         <input
