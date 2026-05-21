@@ -4,7 +4,7 @@ import { LAWYER } from "@/lib/constants";
 
 export function About() {
   return (
-    <section id="sobre" className="py-24 bg-zinc-100 dark:bg-zinc-950">
+    <section id="sobre" className="py-24 bg-zinc-200 dark:bg-zinc-950">
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* Image */}

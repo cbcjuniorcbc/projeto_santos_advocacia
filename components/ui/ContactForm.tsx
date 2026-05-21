@@ -57,7 +57,7 @@ export function ContactForm() {
   };
 
   const inputClass =
-    "w-full bg-zinc-100 dark:bg-zinc-900 border border-zinc-300 dark:border-zinc-700 rounded px-4 py-3 text-zinc-900 dark:text-zinc-50 placeholder-zinc-400 text-sm focus:outline-none focus:border-gold transition-colors";
+    "w-full bg-zinc-200 dark:bg-zinc-900 border border-zinc-300 dark:border-zinc-700 rounded px-4 py-3 text-zinc-900 dark:text-zinc-50 placeholder-zinc-500 text-sm focus:outline-none focus:border-gold transition-colors";
 
   return (
     <form onSubmit={handleSubmit} noValidate className="space-y-4">

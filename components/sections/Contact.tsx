@@ -15,13 +15,13 @@ export function Contact() {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-4">
           {/* Form */}
-          <div className="bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded p-8">
+          <div className="bg-zinc-100 dark:bg-zinc-950 border border-zinc-300 dark:border-zinc-800 rounded p-8">
             <h3 className="font-serif text-xl text-zinc-900 dark:text-zinc-50 mb-6">Envie uma mensagem</h3>
             <ContactForm />
           </div>
 
           {/* Contact data */}
-          <div className="bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded p-8">
+          <div className="bg-zinc-100 dark:bg-zinc-950 border border-zinc-300 dark:border-zinc-800 rounded p-8">
             <h3 className="font-serif text-xl text-zinc-900 dark:text-zinc-50 mb-6">Informações de contato</h3>
             <ul className="space-y-5">
               <li className="flex items-start gap-4">

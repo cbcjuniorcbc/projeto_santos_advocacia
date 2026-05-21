@@ -16,7 +16,7 @@ export function PracticeAreas() {
           {PRACTICE_AREAS.map((area) => (
             <article
               key={area.id}
-              className="group bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded p-8 hover:border-gold/60 transition-all duration-200 hover:shadow-[0_0_30px_rgba(201,168,76,0.08)]"
+              className="group bg-zinc-100 dark:bg-zinc-950 border border-zinc-300 dark:border-zinc-800 rounded p-8 hover:border-gold/60 transition-all duration-200 hover:shadow-[0_0_30px_rgba(201,168,76,0.08)]"
             >
               <div className="w-10 h-10 rounded bg-gold/10 flex items-center justify-center mb-6 group-hover:bg-gold/20 transition-colors">
                 <ScaleIcon className="w-5 h-5 text-gold" />

@@ -29,7 +29,7 @@ export function Navbar() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
         scrolled
-          ? "bg-zinc-100/90 dark:bg-zinc-950/90 backdrop-blur-md border-b border-zinc-200 dark:border-zinc-800"
+          ? "bg-zinc-200/90 dark:bg-zinc-950/90 backdrop-blur-md border-b border-zinc-300 dark:border-zinc-800"
           : "bg-transparent"
       )}
     >
@@ -41,11 +41,11 @@ export function Navbar() {
         {/* Logo */}
         <Link href="/" aria-label="Santos Advocacia Especializada — página inicial">
           <Image
-            src="/images/logo-dourado.png"
+            src="/images/logo-nome.png"
             alt="Santos Advocacia Especializada"
-            width={200}
-            height={52}
-            className="h-12 w-auto dark:brightness-100 brightness-0"
+            width={220}
+            height={56}
+            className="h-14 w-auto dark:brightness-100 brightness-0"
             priority
           />
         </Link>
@@ -95,7 +95,7 @@ export function Navbar() {
 
       {/* Mobile drawer */}
       {menuOpen && (
-        <div className="md:hidden bg-white dark:bg-zinc-950 border-t border-zinc-200 dark:border-zinc-800 px-6 py-4 flex flex-col gap-1">
+        <div className="md:hidden bg-zinc-200 dark:bg-zinc-950 border-t border-zinc-300 dark:border-zinc-800 px-6 py-4 flex flex-col gap-1">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}

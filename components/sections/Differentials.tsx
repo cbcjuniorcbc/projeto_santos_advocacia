@@ -29,7 +29,7 @@ const ICONS: Record<IconName, ({ className }: { className?: string }) => React.J
 
 export function Differentials() {
   return (
-    <section className="py-24 bg-zinc-100 dark:bg-zinc-950">
+    <section className="py-24 bg-zinc-200 dark:bg-zinc-950">
       <div className="max-w-7xl mx-auto px-6">
         <SectionTitle
           tag="Diferenciais"
@@ -43,7 +43,7 @@ export function Differentials() {
             return (
               <div
                 key={item.title}
-                className="bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded p-8 text-center hover:border-gold/40 transition-colors"
+                className="bg-zinc-100 dark:bg-zinc-900 border border-zinc-300 dark:border-zinc-800 rounded p-8 text-center hover:border-gold/40 transition-colors"
               >
                 <div className="w-12 h-12 rounded-full bg-gold/10 flex items-center justify-center mx-auto mb-5">
                   <Icon className="w-6 h-6 text-gold" />

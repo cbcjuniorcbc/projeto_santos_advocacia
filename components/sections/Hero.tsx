@@ -4,7 +4,7 @@ import { OFFICE, LAWYER } from "@/lib/constants";
 
 export function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center grain overflow-hidden bg-zinc-100 dark:bg-zinc-950">
+    <section className="relative min-h-screen flex items-center grain overflow-hidden bg-zinc-200 dark:bg-zinc-950">
       {/* Balança silhouette background */}
       <div
         className="absolute inset-0 flex items-center justify-end pr-8 opacity-[0.04] pointer-events-none select-none"
@@ -15,7 +15,7 @@ export function Hero() {
 
       {/* Gradient overlay */}
       <div
-        className="absolute inset-0 bg-linear-to-br from-zinc-100 via-zinc-100/95 to-zinc-200 dark:from-zinc-950 dark:via-zinc-950/95 dark:to-zinc-900 pointer-events-none"
+        className="absolute inset-0 bg-linear-to-br from-zinc-200 via-zinc-200/95 to-zinc-300 dark:from-zinc-950 dark:via-zinc-950/95 dark:to-zinc-900 pointer-events-none"
         aria-hidden="true"
       />
 
