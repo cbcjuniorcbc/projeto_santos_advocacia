@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { useTheme } from "@/hooks/useTheme";
 import { cn } from "@/lib/utils";
 import { OFFICE } from "@/lib/constants";
@@ -38,7 +39,7 @@ export function Navbar() {
         aria-label="Navegação principal"
       >
         {/* Logo */}
-        <a href="/" aria-label="Santos Advocacia Especializada — página inicial">
+        <Link href="/" aria-label="Santos Advocacia Especializada — página inicial">
           <Image
             src="/images/logo-fundo-preto.png"
             alt="Santos Advocacia Especializada"
@@ -55,7 +56,7 @@ export function Navbar() {
             className="h-10 w-auto dark:hidden block"
             priority
           />
-        </a>
+        </Link>
 
         {/* Desktop links */}
         <div className="hidden md:flex items-center gap-8">
