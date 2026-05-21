@@ -3,7 +3,20 @@
     "allow": [
       "Skill(superpowers:brainstorming)",
       "Skill(superpowers:writing-plans)",
-      "Skill(superpowers:subagent-driven-development)"
+      "Skill(superpowers:subagent-driven-development)",
+      "PowerShell(npm run *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(node -e \"const pkg=require\\('./package.json'\\); console.log\\('next:', pkg.dependencies.next\\); console.log\\('clsx:', pkg.dependencies.clsx\\); console.log\\('tailwindcss:', pkg.devDependencies.tailwindcss\\); console.log\\('typescript:', pkg.devDependencies.typescript\\);\")",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\cbcju\\\\Desktop\\\\projeto_advocacia\" -Force)",
+      "Bash(Select-Object Name)",
+      "Bash(git *)",
+      "Bash(npm --version)",
+      "Bash(npm run *)",
+      "Bash(node -e \"const clsx = require\\('clsx'\\); console.log\\('clsx imported successfully:', typeof clsx.default !== 'undefined' ? 'ESM export' : 'CJS export'\\)\")",
+      "Bash(npx tsc *)",
+      "Bash(tee tsc-output.txt)",
+      "Skill(superpowers:finishing-a-development-branch)"
     ]
   }
 }
