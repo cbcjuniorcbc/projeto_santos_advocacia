@@ -4,7 +4,7 @@ import { OFFICE, LAWYER } from "@/lib/constants";
 
 export function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center grain overflow-hidden bg-zinc-200 dark:bg-zinc-950">
+    <section className="relative flex items-center grain overflow-hidden bg-zinc-200 dark:bg-zinc-950">
       {/* Balança silhouette background */}
       <div
         className="absolute inset-0 flex items-center justify-end pr-8 opacity-[0.04] pointer-events-none select-none"
@@ -85,15 +85,6 @@ export function Hero() {
             </div>
           </div>
         </div>
-      </div>
-
-      {/* Scroll indicator */}
-      <div
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-zinc-600"
-        aria-hidden="true"
-      >
-        <span className="text-xs tracking-widest uppercase">Role</span>
-        <div className="w-px h-8 bg-linear-to-b from-zinc-600 to-transparent" />
       </div>
     </section>
   );

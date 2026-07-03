@@ -43,21 +43,21 @@ export const LAWYER = {
 
 export const PRACTICE_AREAS = [
   {
-    id: "trabalhista",
-    title: "Direito Trabalhista",
+    id: "previdenciario",
+    title: "Direito Previdenciário",
     description:
-      "Atuação estratégica na defesa dos direitos de trabalhadores e empregadores, tanto na esfera preventiva quanto contenciosa, buscando a proteção dos direitos trabalhistas e a solução eficiente de conflitos.",
+      "Atuação completa em benefícios previdenciários e assistenciais, com acompanhamento administrativo e judicial perante o INSS e o Poder Judiciário.",
     details: [
-      "Rescisões contratuais e verbas rescisórias",
-      "Horas extras, adicional noturno e intervalos",
-      "Adicional de insalubridade e periculosidade",
-      "Acidentes de trabalho e doenças ocupacionais",
-      "Indenizações por danos morais, materiais e estéticos",
-      "Assédio moral e assédio sexual",
-      "Reconhecimento de vínculo empregatício",
-      "FGTS, estabilidade e demais direitos trabalhistas",
-      "Defesa em reclamações trabalhistas",
-      "Atuação perante a Justiça do Trabalho",
+      "Planejamento previdenciário",
+      "Aposentadorias",
+      "Aposentadoria por incapacidade permanente (invalidez)",
+      "Auxílio por incapacidade temporária (auxílio-doença)",
+      "Benefícios decorrentes de acidente de trabalho",
+      "Pensão por morte",
+      "Auxílio-acidente",
+      "Benefício de Prestação Continuada (BPC/LOAS)",
+      "Revisão de benefícios previdenciários",
+      "Recursos administrativos e ações judiciais contra o INSS",
     ],
   },
   {
@@ -78,24 +78,6 @@ export const PRACTICE_AREAS = [
     ],
   },
   {
-    id: "previdenciario",
-    title: "Direito Previdenciário",
-    description:
-      "Atuação completa em benefícios previdenciários e assistenciais, com acompanhamento administrativo e judicial perante o INSS e o Poder Judiciário.",
-    details: [
-      "Planejamento previdenciário",
-      "Aposentadorias",
-      "Aposentadoria por incapacidade permanente (invalidez)",
-      "Auxílio por incapacidade temporária (auxílio-doença)",
-      "Benefícios decorrentes de acidente de trabalho",
-      "Pensão por morte",
-      "Auxílio-acidente",
-      "Benefício de Prestação Continuada (BPC/LOAS)",
-      "Revisão de benefícios previdenciários",
-      "Recursos administrativos e ações judiciais contra o INSS",
-    ],
-  },
-    {
     id: "familia",
     title: "Direito da Família",
     description:
@@ -111,7 +93,7 @@ export const PRACTICE_AREAS = [
       "Interdição e curatela",
     ],
   },
-      {
+  {
     id: "assessoria",
     title: "Assessoria Jurídica Empresarial",
     description:
@@ -126,6 +108,24 @@ export const PRACTICE_AREAS = [
       "Defesa em ações cíveis e trabalhistas",
       "Adequação de procedimentos internos",
       "Suporte jurídico permanente para empresas",
+    ],
+  },
+  {
+    id: "trabalhista",
+    title: "Direito Trabalhista",
+    description:
+      "Atuação estratégica na defesa dos direitos de trabalhadores e empregadores, tanto na esfera preventiva quanto contenciosa, buscando a proteção dos direitos trabalhistas e a solução eficiente de conflitos.",
+    details: [
+      "Rescisões contratuais e verbas rescisórias",
+      "Horas extras, adicional noturno e intervalos",
+      "Adicional de insalubridade e periculosidade",
+      "Acidentes de trabalho e doenças ocupacionais",
+      "Indenizações por danos morais, materiais e estéticos",
+      "Assédio moral e assédio sexual",
+      "Reconhecimento de vínculo empregatício",
+      "FGTS, estabilidade e demais direitos trabalhistas",
+      "Defesa em reclamações trabalhistas",
+      "Atuação perante a Justiça do Trabalho",
     ],
   },
 ] as const;

@@ -7,7 +7,9 @@ const AREAS = [
   "Direito Trabalhista",
   "Direito Cível",
   "Direito Previdenciário",
-  "Outro",
+  "Direito da Família",
+  "Assessoria Jurídica Empresarial",
+  "Outros Assuntos",
 ];
 
 interface FormData {
