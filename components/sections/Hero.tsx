@@ -31,7 +31,7 @@ export function Hero() {
           </h1>
 
           <p className="text-zinc-600 dark:text-zinc-400 text-lg leading-relaxed mb-10 max-w-lg">
-            Escritório especializado em Direito Trabalhista, Cível e Previdenciário.
+            Escritório especializado em Direito Trabalhista, Cível, da Família, Previdenciário e Assessoria Jurídica Empresarial.
             Mais de 20 anos de atuação com comprometimento, ética e resultados.
           </p>
 
@@ -51,7 +51,7 @@ export function Hero() {
             </div>
             <div className="w-px h-10 bg-zinc-300 dark:bg-zinc-800" aria-hidden="true" />
             <div>
-              <p className="text-zinc-900 dark:text-zinc-50 font-semibold text-2xl font-serif">3</p>
+              <p className="text-zinc-900 dark:text-zinc-50 font-semibold text-2xl font-serif">5</p>
               <p className="text-zinc-500 text-sm">áreas de especialização</p>
             </div>
             <div className="w-px h-10 bg-zinc-300 dark:bg-zinc-800" aria-hidden="true" />
