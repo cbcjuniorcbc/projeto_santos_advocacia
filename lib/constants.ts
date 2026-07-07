@@ -17,7 +17,7 @@ export const OFFICE = {
   email: "contato@santosadvespecializada.com",
   hours: "Segunda a Sexta, 09h às 18h",
   instagram: "https://www.instagram.com/santosadvespecializada/",
-  facebook: "https://www.facebook.com/santosadvespecializada/",
+  facebook: "https://www.facebook.com/share/1HESSurfUi/?mibextid=wwXIfr",
   mapsEmbed:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3655.1!2d-46.8513!3d-23.6512!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sRua+Cerqueira+C%C3%A9sar%2C+841%2C+Embu+das+Artes!5e0!3m2!1spt-BR!2sbr!4v1",
 } as const;
